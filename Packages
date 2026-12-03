@@ -1864,6 +1864,25 @@ SileoDepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resource
 
 Package: com.dvntm.ytlite
 Architecture: iphoneos-arm
+Version: 6.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 40680
+Depends: mobilesubstrate
+Filename: ./pool/iphoneos-arm/com.dvntm.ytlite_6.0.1_iphoneos-arm.deb
+Size: 14060672
+MD5sum: ef47ac6a087d227c005fc2b3044998f3
+SHA1: c48529fa345525869800b6aaf12457b8cd075160
+SHA256: a95e0056b975e3e6f38fde4354276f20f4c4bd8e786906fee6c4e36111df934a
+SHA512: f0e083c928aebf6dd2653354bdcca460d42764a833d3c54a4279ed4dcc72d95f400804e5ef0eb27588a60cc4ae0ec96317378975da86b27161e4cc9ff1df8455
+Description: Lightweight YouTube Enhancer
+Name: YTLite
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+SileoDepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Architecture: iphoneos-arm
 Version: 6.0
 Section: Tweaks
 Maintainer: dvntm
@@ -6027,6 +6046,25 @@ MD5sum: 5134e22aec6d8a3b7e09ce69e49b2dbd
 SHA1: de37ad04ae69ec549e3c4eaf197f131c551a48a0
 SHA256: 9ebeace66909cac0bd1749daaf26113c51d0d6704a58d941f859920fc4a47283
 SHA512: 6fe8633ab9f3f859d11bb463aa7d16be5fd4934be5547a4671074e90beae30ae8cf21696fb5e6d692342d1e5e9f4ea9675e8e03f3b3b3a3f120d69f2e472c197
+Description: Lightweight YouTube Enhancer
+Name: YTLite
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+SileoDepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Architecture: iphoneos-arm64
+Version: 6.0.1
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 40680
+Depends: mobilesubstrate
+Filename: ./pool/iphoneos-arm64/com.dvntm.ytlite_6.0.1_iphoneos-arm64.deb
+Size: 14058386
+MD5sum: cf6e628db39b92e0d30cfeb148205298
+SHA1: f957dac813bcf7f100098c3b5bbe831c82ed0dcc
+SHA256: 13cd7c88148d90114b207bca5e2b5fcb7bd55d8f105b0c9fc119f87d389a3330
+SHA512: b944eb48ba6bd48e172ee2dd8059c42adcba8be348afc6192d0a64351b3e1773af48426f1d25af89472c834c03f748c9b918b510deb9be7cc719f007c6ed9e4c
 Description: Lightweight YouTube Enhancer
 Name: YTLite
 Author: dvntm
