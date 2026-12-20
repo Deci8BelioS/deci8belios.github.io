@@ -1,7 +1,7 @@
 Architectures: iphoneos-arm iphoneos-arm64
 Codename: ios
 Components: main
-Date: Sun, 20 Dec 2026 16:36:46 +0000
+Date: Sun, 20 Dec 2026 20:58:52 +0000
 Description: Repositorio de DeciBelioS para iOS
 Label: DeciBelioS - Main
 Origin: DeciBelioS
@@ -15,7 +15,7 @@ MD5Sum:
  ec2c42d45ed2315500ec7e03a88a61ac            78871 Packages.lzma
  3953359f6bb71789cbcfb4607ed13f64            78936 Packages.xz
  759aa8c17e2971d6ce9c4e06cc2ad80d            77570 Packages.zst
- 8019c650253de3f6989c3357c720f253              231 Release
+ 4698f733fbcc8bf65ab32aa2454e2bfe              231 Release
  0af9eefd947bda7cade342e6ea3433e6           172326 rootful/Packages
  d77ace041b9547977fc494074d7be25e            39996 rootful/Packages.bz2
  e0b5a7c2a8a8b9ba2d8cff4b8c136b63            46821 rootful/Packages.gz
@@ -38,7 +38,7 @@ SHA1:
  a4ce36bef5cf60880d7f66dfa5d70740f0060c2c            78871 Packages.lzma
  b31dafbcc3e01a3d05f9742a984252c53bf26d12            78936 Packages.xz
  073b0d1b521e832fddd3127718a33b274c0765b8            77570 Packages.zst
- 7224583f0fc539074b23bff116e9c79effd717e4              231 Release
+ 4be31af4a881024b7fcfdf53dd0a14c3ab9fc1d9              231 Release
  ec9765559fd711712ba95619fcd9b36e7d6c9ab6           172326 rootful/Packages
  1c50d757b9ad641ecffbe97ec4d3053447ac55e1            39996 rootful/Packages.bz2
  688985b7c43173d01c6e477ca5e0c9adb48a2f23            46821 rootful/Packages.gz
@@ -61,7 +61,7 @@ SHA256:
  105534b6a595feb52a34ce68a1369d832b5cff3c8b68db9b84cb2741b6432c7e            78871 Packages.lzma
  551846715eca9d3d615121ca8736420d7aab5d2b1f4064901ce81149481cfe41            78936 Packages.xz
  fa678c47ed2646235a20d7787a96684e26ad07b75c4e2a7b070698fc5787f16e            77570 Packages.zst
- da864ab4baaa06d02fe6e0eb907d454294b8dc6a63b150a1e411d3fcdad5f766              231 Release
+ b51596379d10eac8a9d95f9f3235c302b4904684117de979bb567fef22f9acf4              231 Release
  93abdef650d84640c691e306b429d0ba4a319b4d883282010d6e88b461dc73e9           172326 rootful/Packages
  d5244623710ed19033ced5530963e4622270f763c70f7cc835999ba9e6b179dc            39996 rootful/Packages.bz2
  dad3b6c09db64156a424de765ba10c40ef6f1306d670097b354dc3c625e6c01b            46821 rootful/Packages.gz
@@ -84,7 +84,7 @@ SHA512:
  cc5f8ee26465f3b21aa33b46ed69312696031f1c9222ecf147366a1714b37c8405b1d47b3e4ec5a36fc10cda55179aeffe48401b93b443b6af89addae0381ede            78871 Packages.lzma
  452f59568fea72f32867b7a5178e079fcf4bb458374755493045191b8f7e4442826562477423a4fd1c3b5654e4011dcb5402dea0cd495b1321e872cfd5aeee7c            78936 Packages.xz
  a62bbfd3fbdd8444c6a5e9ce7ffb3da457d45b9f9b318b26cc7c6fd5fd82899ba02c9d4a4d8cd731c14c7d1d918b353daf5965678e1bda96fdcf13ba6bf71db4            77570 Packages.zst
- a16846ea2a80b494ad00aba7444e78c52bf15c3057339411e8b4f441fe62344905bcae3d44388c46fbbc16a2c5f1bfbac93ea7d82b2a2f8dc1ce7c23312e62bc              231 Release
+ 1e5a160adeec1f85e6990f891578bfa6b84b6f7af8badd7d1d9280024576cc150be9adad097fb14d1b3433fcd09b5f78c7b55fcd4b708d97493554c751e55262              231 Release
  61c00525493f27f26122bb97a0fdb7665ca6dae3084b5ee7df2c1dd09976f87f8c3ed3356089e9661ae564fc6c687592757fb1fc72108fbb37031235b9fbece0           172326 rootful/Packages
  1b3fea812fbcb74bb6bd0f7e462f14aa707f6e3aa833b797bfd016c781933f9afac84fb78af29d1a6bafb19ae4e5555577fffd9d52c761d2f04273ef5d34b7ea            39996 rootful/Packages.bz2
  8f2282e4efe7d6a465ac438fa127b0f9c263d7eb0345120d5b22395eda6677e96593000f92dbba34006d9832e71f499a16de465920680e10af7c492a9c17556e            46821 rootful/Packages.gz
