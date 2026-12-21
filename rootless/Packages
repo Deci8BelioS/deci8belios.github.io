@@ -2009,6 +2009,25 @@ SileoDepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resource
 
 Package: com.dvntm.ytlite
 Architecture: iphoneos-arm64
+Version: 6.0.3
+Section: Tweaks
+Maintainer: dvntm
+Installed-Size: 40900
+Depends: mobilesubstrate
+Filename: ./pool/iphoneos-arm64/com.dvntm.ytlite_6.0.3_iphoneos-arm64.deb
+Size: 14115940
+MD5sum: 76b585851b704f6faaf8e74cc2eb615b
+SHA1: 46f82edbc1a90689bb5a24ad6e67728eb2f4237b
+SHA256: 4caee46dd048afa26081cfa8acb3370cd8e71342459f7df5f1bd7121152ee08a
+SHA512: 5e921df34adecce4ef00476ad254003308ca1524feb747d8d5b85efc5f51c2e80bb6e2d1d80368dfc79dd22c26d94327275da87282a3cfdfa102246ccc91548c
+Description: Lightweight YouTube Enhancer
+Name: YTLite
+Author: dvntm
+Icon: https://raw.githubusercontent.com/dayanch96/YTLite/refs/heads/main/Resources/icon.png
+SileoDepiction: https://raw.githubusercontent.com/dayanch96/YTLite/main/Resources/depiction.json
+
+Package: com.dvntm.ytlite
+Architecture: iphoneos-arm64
 Version: 6.0
 Section: Tweaks
 Maintainer: dvntm
