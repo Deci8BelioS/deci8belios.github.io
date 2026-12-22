@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: iphoneos-arm iphoneos-arm64
 Codename: ios
 Components: main
-Date: Mon, 21 Dec 2026 23:57:39 +0000
+Date: Tue, 22 Dec 2026 05:13:21 +0000
 Description: Repositorio de DeciBelioS para iOS
 Label: DeciBelioS - Main
 Origin: DeciBelioS
@@ -18,7 +18,7 @@ MD5Sum:
  dfd40fa954c9274e3d3a9cd0e615e64a            79178 Packages.lzma
  ea4ceee70c1bb40c7191a500a53e05dd            79240 Packages.xz
  e134f00fb36893ce2052074f683ce5a9            77882 Packages.zst
- f35c03ac95277b22c7492687496b7124              231 Release
+ 2911bfff43702e255d095828bb488ecd              231 Release
  ce3451aab02d1bc69721b0eef4e22475           173117 rootful/Packages
  58a3f7186f26c925e70f7ef5fd2b74ce            40107 rootful/Packages.bz2
  fa2380b6f6932b0b144a8742238ee967            47015 rootful/Packages.gz
@@ -41,7 +41,7 @@ SHA1:
  96dc752c829835fcbc2d28af0915ff22222a6da6            79178 Packages.lzma
  0b916cad1df454f95b5d9b3745e29721d8c74766            79240 Packages.xz
  fdc35bd030429be4906ea4b5c8a0f464c6d82760            77882 Packages.zst
- 77788b2e9907761236fd246aa167af8abe5a88ca              231 Release
+ a17e6547ddd0b0100cea606231c563844dbf2476              231 Release
  be1db935dc1a0daef71d1b78913e9ec673e84b5a           173117 rootful/Packages
  f53a1f1d73950b3fb7487178d40dea215f3346e1            40107 rootful/Packages.bz2
  ce489314cb503ec7703a29f9aa386ded19d3b578            47015 rootful/Packages.gz
@@ -64,7 +64,7 @@ SHA256:
  51c9ddf640c51f57c01eae3b65fadf580e6adabe54b32ed4ee9f8659aa9d9bb7            79178 Packages.lzma
  e4298fa88f153d738edcaeae03ffee916985b622fa73973490e30f2c2b290a77            79240 Packages.xz
  0b034cf447471b9cae5c78ea0340409e11ecd69addb18dbb13a6ced0572276e4            77882 Packages.zst
- 61ee0b1fea2c7db030d5478a1d17c0dd8e8236280795e40920097f0bcf04ed43              231 Release
+ 2acc1d2969d00bd4650fd88f8915c4973affc0fc27345efd66c3da6e0dc501d2              231 Release
  0495606212a9513014fa25fd4efc83f85aaf86bc4dc278ebea72b22d2862ce23           173117 rootful/Packages
  38bbfb13427bae50b909abc28f9d152b37aeaa80e7216896ececd64789db71d2            40107 rootful/Packages.bz2
  bdd1cde77b149a78dbd06aae93c45c5c6a6c83a48f57e17349e10ef002bb4a1a            47015 rootful/Packages.gz
@@ -87,7 +87,7 @@ SHA512:
  27277c2aaf30b61d275ad251c59a09afabf221cd0eb12eb563271e469940f9d491740973ee733a23d755ad379c5150150502ecb3812a672a5efde8a041cad452            79178 Packages.lzma
  0338041da92733d35b390f005df24d2678a79d3d10b01841b4b4a892465855fd663be35c6e5cd60a63bdcf156625ba027a1b4b65d32aff9cca683a41696a5883            79240 Packages.xz
  da0696403c65c48c0ad27b270fb70ffffe82df893bb607c0b8643d5684499295ec6e9593d697a4f9c63631ad677998510831434c9b4eaeb05f60cf88eb8fe7b4            77882 Packages.zst
- a7dfb127bac4bc147081055ac01958605bdd2439a00561f4ca51bf69f3829a7c3b7ac8ad18347c7c0ce3ef888f9d7895fa4072ca4b64cc81b7fccaaddd5e9e7d              231 Release
+ 1a3ffc07b6cc2469b3d4869a4b67fa9372154258c97eeb0c487e93070ed767fd55509c0d629e4aaeca6a128f10ab18f832a6834707499c0bcbf8aeabef119219              231 Release
  e10da93cb4d2543703ba876599c20d8d9463f48040feee002af61576423f3ddc00fac1c1568333f47565ade3e63af15e9b6cd231dad593017cf00f6fdd950334           173117 rootful/Packages
  b3186d29fc65bb2cf12270ee9ade5f0a5ec1b959707c375e805e9c5426669c25d22a92cbf88ce320915430b670e7d4234b72443cc56425328e8e4e75d9610b0c            40107 rootful/Packages.bz2
  fefb88ef4f84e5e3fe5c4918abc13e97a69d2447f1a3d2d77c0c9c058c19288c964f6f19263628c37c636eb47ba375d1338145e2e7bee054f20e10d8d429db4e            47015 rootful/Packages.gz
@@ -104,17 +104,17 @@ SHA512:
  40db08d179db0856f421205371e4df50dae1770559067a2e486dc344efd8f1aa4ad6d319d439945e9e6be0bf8ccd1ca522942a2dc9163fe45f91d8cc689fc173            41134 rootless/Packages.zst
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1fHu2hn62Wfk4dZCnuK51HhMNowFAmspvPQACgkQnuK51HhM
-Nox8cA/9FhcyrSnsYQAz751wmBeX1ee35QSbBBaI8lIih0nDONg/mKXXXgJruDIU
-2PdSI1tTQi1c90lgEvTesHl3VWf/KwwnC8bbJIGnjWBrYssnn7Dek21ITOpSFy9D
-drll5D4NA49rtMLAQF2f1PqiDcjv4oJm+wN6a66blt1SJCZcKM6Mt1OK8iH4J8Rh
-oW92e/MgnI32XzRniF8LTDJcUEKVSlR/YkZNxrpLcUh9XYcUtez1ZHihHWa8R9Gs
-EEmb47OB3sICEXAsjvkPCsux1Zuu4JkdtdLGMxhhBRc9eKlSeW8K2Wl4kxZuAFh6
-96rpTmGkqo0NSouGyGO1JMUovhnkYAWyb3nW7hi0wToVmQn8vAL8/ZT/OxL/L1s7
-aetEZW/px8GDMM87DU7zP3En39eipEquEzqidljy0HYhogKzyL3wyJNm2VKGPo5m
-3gEQCB0R04OqgQQrox4XqM0m+62RnYBKL8OWomCzKV7lRSp6DDtHVwDdNmkn61D8
-2sxU6fG+ScurQWWCMB5xaZR34YAZjSJ5/07K3KLjuCbkFuPWE6ffSr64c16EOD05
-RRKTAga9VjNmziZhEWNjeBlhWLNwY3pKBxLcoxsa/XHejgxzSrr74LX6d1OcfbXd
-+Sjw71LgowspH4AECXaFh5QMmMb5Oxqeo6tMX8ROoGu5bHD2exI=
-=bTCs
+iQIzBAEBCgAdFiEE1fHu2hn62Wfk4dZCnuK51HhMNowFAmsqBvIACgkQnuK51HhM
+NoxW0g//VTnf8bMGNwf5KIOtEggXYY1AFIqei6rQUoJrc6atU+8kfuo/KkofE2fF
+8SgKRzOb0VHlysVXYjMe0LYMaKvTFZS1DlXH22AcBE3DWfEPmrsyZfPTkY6ESSug
+fvabDY9bcHERYzMD0zRx9mkOnd4baEFP5gIa4H02ZqLoLBtCrWWUCUZmZEapdHIG
+fH4k5LsaN5cGB6Ao9jnwlDuk7iYXxvdoSLRiIE8PVPx4GDkEJA4zdMqZeqRiEQGX
+WfYvtourBjSj8Wy5VKtccBwSy5IoZ9PrgWKV5+5i+LzMTC8wj/2WjBZMg1lNsezl
+ZEtfByNnBeRmb8TXh7UnJNGD+6wjtJu35F2GFtygKrxkWimo3xotWehjxVyYlqqC
+XPM0S2mGSDokROT+ekyOLGQYk6zjYz+vZj5DsWjCi1k34NmyM8WPaqYXJPxIFNRH
+VuZSWuUqucQ1Tks+WhA2f+xegmILf1VWX2JTVBAzgcmVyD2XJHQFoNMRtME7+WuT
+uKgay4x07+3J/3zmLtHaqnjwd18JzD2oj2LboF5OE2KQsIJbpYkNkMsJFtwNi48U
+kF0H0wGSg3S/EDj6bWKWVnhT+/38U2BjoqtYpOm8JotdiCirzug/yfQAMO7Rme2L
+nsxsJRA58lboDPQSTKRtD85bp1wOhVKBueaz8ofdjgRZ+ZOEeEA=
+=510y
 -----END PGP SIGNATURE-----
