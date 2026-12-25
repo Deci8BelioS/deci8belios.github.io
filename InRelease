@@ -4,21 +4,21 @@ Hash: SHA512
 Architectures: iphoneos-arm iphoneos-arm64
 Codename: ios
 Components: main
-Date: Thu, 24 Dec 2026 22:23:46 +0000
+Date: Fri, 25 Dec 2026 04:01:39 +0000
 Description: Repositorio de DeciBelioS para iOS
 Label: DeciBelioS - Main
 Origin: DeciBelioS
 Suite: stable
 Version: 1.0
 MD5Sum:
- 9bf2aae45d22fc81bfdff0ea7790fe95           358310 Packages
- 88458052be525622a1038ece350ba90c            78965 Packages.bz2
- bfd2e9a3e50fdae527922e760c73ebfd            96514 Packages.gz
- ea0657f8e75044783198061486ea5ab1           128900 Packages.lz4
- dfd40fa954c9274e3d3a9cd0e615e64a            79178 Packages.lzma
- ea4ceee70c1bb40c7191a500a53e05dd            79240 Packages.xz
- e134f00fb36893ce2052074f683ce5a9            77882 Packages.zst
- 4798b04b1abef43e1e685c08804c320b              231 Release
+ 75f6affb047a02c3e72590b1d728475a           359939 Packages
+ 7782a932dd38ccc230f81abc1628c7b6            79256 Packages.bz2
+ 2cfd99e8a7f641329681a4ed50866d11            96895 Packages.gz
+ 4630018c548616daa6f2d2e0fecbb08c           129404 Packages.lz4
+ 60810f7a3d7abc6a16edd0ae11c5516a            79505 Packages.lzma
+ 505a3c36a0879e3be93c2e1017b4da38            79568 Packages.xz
+ 7927a3abdbc8977f96559db487553b6c            78177 Packages.zst
+ 4ed859e15241538a670d3eeb380cc018              231 Release
  ce3451aab02d1bc69721b0eef4e22475           173117 rootful/Packages
  58a3f7186f26c925e70f7ef5fd2b74ce            40107 rootful/Packages.bz2
  fa2380b6f6932b0b144a8742238ee967            47015 rootful/Packages.gz
@@ -26,22 +26,22 @@ MD5Sum:
  c5a7ef751d4bc4ca80aad3c5d96afbee            39530 rootful/Packages.lzma
  ed1d71f75425917bea4ab187a7a769d9            39584 rootful/Packages.xz
  51a236a3954543ad493e23498cafc8d3            38913 rootful/Packages.zst
- 06f49047fe645e5e6c8221c1ba2c95b6           185193 rootless/Packages
- 228e57a7a666a99f2a4e1b12520bbbf1            42408 rootless/Packages.bz2
- 2028cd5ed286d60ceba5dd66de8133c7            49738 rootless/Packages.gz
- 20e9873ae01c9cc023602d95cfea3bb3            67300 rootless/Packages.lz4
- cd0410607ca8e4567825ce4371a8f4b1            41777 rootless/Packages.lzma
- 8c94c67105088d04c934c73b56e9dbaf            41832 rootless/Packages.xz
- ed847f92407b4b70d07b0f5ffb8909d4            41134 rootless/Packages.zst
+ 5d1d6ad8b183c5c604528aab2aa95815           186822 rootless/Packages
+ 474f1de5a5bb9df658b37524cfe97a3e            42749 rootless/Packages.bz2
+ 004c9bec0b67eed62a3194aa06df438d            50124 rootless/Packages.gz
+ ba6149c6a5bf14a0aabfc9f178386289            67790 rootless/Packages.lz4
+ a7fec0366a6584d2f8a326ff898665ef            42093 rootless/Packages.lzma
+ b613b190ce279706d2317dcdeb042808            42148 rootless/Packages.xz
+ cb1077f7277f6f5632dee3cf7ff3d2c5            41447 rootless/Packages.zst
 SHA1:
- 500425cba04b196a6e16bfc5ab9e4f9c39d016ba           358310 Packages
- 896c342296827a334bec45930fc6074286673125            78965 Packages.bz2
- 59eb96983919058f9a34798bcce882be88e93faf            96514 Packages.gz
- 4f0fbc864e4779cde41ad54659eabec09f380764           128900 Packages.lz4
- 96dc752c829835fcbc2d28af0915ff22222a6da6            79178 Packages.lzma
- 0b916cad1df454f95b5d9b3745e29721d8c74766            79240 Packages.xz
- fdc35bd030429be4906ea4b5c8a0f464c6d82760            77882 Packages.zst
- db87686fd45a0712469dc0b5d0e55cb0b21fae59              231 Release
+ c4834fd7c4707037dd0694af82294f1c913c2414           359939 Packages
+ 4143977700522f2980df11505c44ff166cdaa5ed            79256 Packages.bz2
+ 8272de01ef27a129559df8e9ae0ed2ceabeba004            96895 Packages.gz
+ 086e46e1c51d2169e31a765bf5b6d5da39253279           129404 Packages.lz4
+ b14f1dc32f6370ec6e5498d5b53c2d9e7b26c3ad            79505 Packages.lzma
+ e654d568f76ae8cacfb25b88b2c453eb551bfc32            79568 Packages.xz
+ 557d3ed758eb4cb14d188a9c5692c2dfa378061d            78177 Packages.zst
+ d419aa114a668371a639861ffae3553cd9a754f2              231 Release
  be1db935dc1a0daef71d1b78913e9ec673e84b5a           173117 rootful/Packages
  f53a1f1d73950b3fb7487178d40dea215f3346e1            40107 rootful/Packages.bz2
  ce489314cb503ec7703a29f9aa386ded19d3b578            47015 rootful/Packages.gz
@@ -49,22 +49,22 @@ SHA1:
  71ad40594b382f09518fcf8e7f4c4ba8ba0bfaef            39530 rootful/Packages.lzma
  6214a847d297b9e61a669522a72f399f161df420            39584 rootful/Packages.xz
  630fc20ffc16d3ee43f3aca1f81642689082c4c4            38913 rootful/Packages.zst
- 2d98dee0cb603fbdc07f0cfc11fdd97f4bca10c2           185193 rootless/Packages
- 416a26aa2921017dcc64abbbcef5b144ce2736c8            42408 rootless/Packages.bz2
- f365a6dd37cc5b269d8f6e6bdeb51b276f4efc8f            49738 rootless/Packages.gz
- c561b23e2426cf786e99b7a0a1be5f6e71084020            67300 rootless/Packages.lz4
- c044337b67f5b4975d9b1fb74d96df9923e74cda            41777 rootless/Packages.lzma
- eb90675d26b0f3b2f033972886e8a236cff622a7            41832 rootless/Packages.xz
- d4fd2df5ca5c637490ea6e25025e4310497d8a55            41134 rootless/Packages.zst
+ ad2136c2200250bdb2daf98a54ae37f1ad94731d           186822 rootless/Packages
+ 51f6e3d4e755658d97db21003250866ed56b0968            42749 rootless/Packages.bz2
+ d8bfa63904f9539fe4f0d5ca8fa3d3206cf97e67            50124 rootless/Packages.gz
+ 5daacd6dfe6337e0a2538ce19e5f47b04a154bae            67790 rootless/Packages.lz4
+ b2eb556f8b893df7ee2db7d6f5ead8851f4ed6a8            42093 rootless/Packages.lzma
+ fc7830890204b78c6971bd6b55326e15081889d8            42148 rootless/Packages.xz
+ efb6404119cba1ff6ec92aafcdbbf6313c7a91fa            41447 rootless/Packages.zst
 SHA256:
- 63c3c7374ed02600801ff2b9ca32d8954fa7083480f11b48f0b38c10fbce68b6           358310 Packages
- 55d4e451cc5434756c1cf0dccc3ced05883a8a8f64bed2d7f762d9506fa9a2a7            78965 Packages.bz2
- 10a669d2ea0f24b888ff026d9aba0b4cab56ae920a87d39068750ab013d96ea9            96514 Packages.gz
- 336d8d44a965b7ce64ff22065f94bfef46f962449aba46c1112f54e3f2d33e83           128900 Packages.lz4
- 51c9ddf640c51f57c01eae3b65fadf580e6adabe54b32ed4ee9f8659aa9d9bb7            79178 Packages.lzma
- e4298fa88f153d738edcaeae03ffee916985b622fa73973490e30f2c2b290a77            79240 Packages.xz
- 0b034cf447471b9cae5c78ea0340409e11ecd69addb18dbb13a6ced0572276e4            77882 Packages.zst
- fdbae582ac22485088311816e2989be7521151164760bfdec8a2b75c302e1256              231 Release
+ 5b06499eed477c7408912f700ed0cd521c110c20aa0d5be4318b4d18cd9c11c7           359939 Packages
+ ff9de5b31e1d7ca87bee77addd9eafa7dcb98c87ba81a7e76836347e81002b92            79256 Packages.bz2
+ 4d077ca45a7ca605ad310cd987084e41dc232ea575c3f36136c35ed6199a7194            96895 Packages.gz
+ ddbfdf1a3994cfe4359313cf1f83e1b203e26beb6fea3eefe0bc36825dcf0271           129404 Packages.lz4
+ dccfb7a98d25acef51d643f320ba540bfa45223be6f3b899f53a318982a7605d            79505 Packages.lzma
+ 48461417180752efffe39356e623b9b461a166d41a926ae4c38eaba3d2aebf39            79568 Packages.xz
+ b1764271cc1ed997d670df92fb606b795857108adf4f25b04600722d91119508            78177 Packages.zst
+ 8ce25be2bd49e076a3997e6a1a4b510c1215d5622727e460b78d3daf52c828b4              231 Release
  0495606212a9513014fa25fd4efc83f85aaf86bc4dc278ebea72b22d2862ce23           173117 rootful/Packages
  38bbfb13427bae50b909abc28f9d152b37aeaa80e7216896ececd64789db71d2            40107 rootful/Packages.bz2
  bdd1cde77b149a78dbd06aae93c45c5c6a6c83a48f57e17349e10ef002bb4a1a            47015 rootful/Packages.gz
@@ -72,22 +72,22 @@ SHA256:
  9abcd7ff84d219d50833951b1ca0b6892e901ec82a105a6f3d3f30991c305631            39530 rootful/Packages.lzma
  28961c6bd0e12988afd22f379c882503c5596b4d8db1d5de73b3285149a72404            39584 rootful/Packages.xz
  12a3bc79cf03b7850543710a91fd58dd38a8ee0ef9bceef2dfffdf6464a37a0b            38913 rootful/Packages.zst
- 47e4ebe811d0fce09a9c1bd091b73c7e0e744a92c3a0b97a35f47658d82e8556           185193 rootless/Packages
- 294ce3f158e8b6c8cf7632b74be445fafd7a31f4a4d5540e38ae3acd0ff9425a            42408 rootless/Packages.bz2
- c3c39d834f645347bdbca1b923f625497c187c92e173f7e3f4adce3e40294347            49738 rootless/Packages.gz
- 093bf48deea4bfd974a0774c4534f339a1f0752932b7e001f4fb398dbf8f1308            67300 rootless/Packages.lz4
- 9d453e041f2261818c549e12e40b082071ce2faaf7de4c6c9a2ce51224863083            41777 rootless/Packages.lzma
- 1690dd740cdc49c6467a0fc7effac601e44b2d1d272de43646809563cb16fc0d            41832 rootless/Packages.xz
- 780f4b5245cbe114cc65e79976001225ec5e56a0f6324a5d79cf967f40a1b2cd            41134 rootless/Packages.zst
+ d6b7a0499d451f985303eaa8c592a48d2034d9e89566ea43e560ef51f8cb3976           186822 rootless/Packages
+ f2d9636a57a2473e72ef8b4c2abf761a48f6c334d91a18561cceb898123b60b1            42749 rootless/Packages.bz2
+ 4fa5657d432cfcf1244eae20540d5af2eee1f695a056b4a2bb3d148a2aefe85e            50124 rootless/Packages.gz
+ 63a6a261dcc5f718cdde448e8825d92cdb2324a9756a700d6f44b19fd8332c8f            67790 rootless/Packages.lz4
+ e259e668f374211ae5fc869a18e8c576072aa9166205100afb7c8e8552ac178b            42093 rootless/Packages.lzma
+ 05754f318ff90b25ed709bb2bd81fbf22b63e018396f09e5218026afdf3982d5            42148 rootless/Packages.xz
+ d29c7bc60c4d169c600c8b5edaa368f52d9c7702e443aa160418edbba32825dc            41447 rootless/Packages.zst
 SHA512:
- 900f7b02b934bebf28d1d4de8985dba78ae761ea9ba1e3cb75d33b8c3071232e5095bd8476c83c8263dedffdde1aee4918e5b9ec3a710885e361d6037051071a           358310 Packages
- 8255342eb7082bd95290ba302c4e052b6ba92306a4777f5b719e774e3105f4af3654e95c6762b1095a9790352b46f0fcf42179c91458dede0f318affed2726ae            78965 Packages.bz2
- c9e6a4a7bd80dc074d1e13a56a28e0d35e797897d006e6d7588082c9951eb581ae9c5cb2f6d9d802afd63f9715857d61db42b6f0dd195da937c842ff0d0d4557            96514 Packages.gz
- 980b6b803633766d3fee698298e3f39a0565c0201fd57efd05646b6f0890841282c72e4038f4c55e9a9b55c49fa64941bbebbdb8a91ffd6793155ec8adee23d2           128900 Packages.lz4
- 27277c2aaf30b61d275ad251c59a09afabf221cd0eb12eb563271e469940f9d491740973ee733a23d755ad379c5150150502ecb3812a672a5efde8a041cad452            79178 Packages.lzma
- 0338041da92733d35b390f005df24d2678a79d3d10b01841b4b4a892465855fd663be35c6e5cd60a63bdcf156625ba027a1b4b65d32aff9cca683a41696a5883            79240 Packages.xz
- da0696403c65c48c0ad27b270fb70ffffe82df893bb607c0b8643d5684499295ec6e9593d697a4f9c63631ad677998510831434c9b4eaeb05f60cf88eb8fe7b4            77882 Packages.zst
- 0e12b71a26671e87af8e4c901b2c20ac0f1b7ddc0d5710b1c626a5a24d9f958649357399b96505754c2276545672824f2f8316e51a19ed775189b9e002d558b4              231 Release
+ 288b1c03d8fcbc9cbbc41cfe98b18b6f6c03819fac944a8502f502d56d83326bc3ecfc7bb58d3e5461e53b5157dea9e7e635da4220e9c59d00c51adc57f6b049           359939 Packages
+ a52217d0a5e3fe50db17119b7aeda26068a1b17c79f79f6448101c859aa761f6d0509e3eabeaf59ac8533e4d1bcc12ead2a4d0cd125fb4da1e2ede6c3cfa4296            79256 Packages.bz2
+ b320b00287af28e39fc2542bda15d043cb26710ed9b2b13567790db73a4dc16fe032ab1286894806538c37dc137b70bfdc24da8d690a62a6538a9a1c9fe2feb8            96895 Packages.gz
+ dac8e95a211b96f200830afe2992aa28b9d418f55520ec4a14c02535afea66d19a26e6f5ebce07cd3b58bc5c4f6423d3a3432acf5bd6476c6681f89b6d28a4ee           129404 Packages.lz4
+ 41a98b9218efaf1b134a47897dd4c317e8549c9ffdc7b0e04863a7916601b79e4ea79353d9796aed7c294621b703475d04c4c14c103a424836a4c7053ca2b49b            79505 Packages.lzma
+ 6dd9b8c87f918d684cdab3990a8d614f27210c21e93973a4fda4e73493df134e3750e1d2ee04e5dd1089c8d64c028c26fcc56334dbf7190beb8db8eca06d512d            79568 Packages.xz
+ 7c309e7939dfddeeebfdfa36527dd5945e4014f1a7d11750dad0b70d822d541285f3901fc0707432643188af4cfde96aec11aca13cb2bcf224b0a9be08852869            78177 Packages.zst
+ 61a2b30ff257851e3f2d3e402af58e2cdee196af4c403bb94ae9037eec98c4e25a537dc6e0b19a7e446bcdeb33c440385085b81b4e223a370511ddb71b6367e7              231 Release
  e10da93cb4d2543703ba876599c20d8d9463f48040feee002af61576423f3ddc00fac1c1568333f47565ade3e63af15e9b6cd231dad593017cf00f6fdd950334           173117 rootful/Packages
  b3186d29fc65bb2cf12270ee9ade5f0a5ec1b959707c375e805e9c5426669c25d22a92cbf88ce320915430b670e7d4234b72443cc56425328e8e4e75d9610b0c            40107 rootful/Packages.bz2
  fefb88ef4f84e5e3fe5c4918abc13e97a69d2447f1a3d2d77c0c9c058c19288c964f6f19263628c37c636eb47ba375d1338145e2e7bee054f20e10d8d429db4e            47015 rootful/Packages.gz
@@ -95,26 +95,26 @@ SHA512:
  10586ea6a0e57c188a6d30f77da865c5714919ad229c7358c6d9ec80db9d7516a8ff25b363cc40b1d9f6daabdb4e66f26a85b866f0970a68072b7d043b11354d            39530 rootful/Packages.lzma
  05ca8df62209e05db6199e131ff9bc321720529df8b1e5649e6e2cbcc94c045973ed539c50135f3bfaef20514f358ef7c1757e9ecaba2b1f91acd5db6cf97fb9            39584 rootful/Packages.xz
  bb41ae1bf15a83133335b0815da63cc77cf1d15c44278eb7c07c3a8ecdcf5aaae358ec44e4b68e19d9589328b9c00bf57a5748f981db7e279fd2919de38dcd66            38913 rootful/Packages.zst
- 6ddc80687e10cf07c60e81e74a8c36d33bab831ac6a6677f4f31466f78a67a5ca541a00e27fc9705e2238503da470d26e155029b7b36605cc7bb8c47c4b92f3f           185193 rootless/Packages
- d94bca0feaed33f477c5e3f0ab6b7e57146dc6c5bab3105db97b41a6df9a99a989e6a2c3624e649d7d9d3ff0c4bef07e6d20f379e8352665241684c2efc7b71b            42408 rootless/Packages.bz2
- 218c9a144684a5df477b08cc0869674406581727153498dc863858d94606ddba528e32ddca84ec732529c1f6e5b0f23e685a36d1a358fe9945da255f98faf080            49738 rootless/Packages.gz
- 5f97e8868e51aef7a3c87488cb616760753f22f41d5a1e428a2e2e20f42c9f59ec509cc6d76b124d7431963453d1116d65a4f559f20def7cd6c597cfbb21095a            67300 rootless/Packages.lz4
- f925302b4a5fdd3e223f07f1bc1b7ee16abb8c38c2a8be4d6f55a416ba70b4c46a9c0866d6dcff9eef21f0d6aee8fa8fe0156c4896cd1518bcc84e8eb85c2c66            41777 rootless/Packages.lzma
- 9e9aabf4879a095cb8d88a01ba22b128bc983166cc3c5cb15b231334db16d05027bf9adc19e497f042db31e1394d3e9f33a3890acf0f9f823df8e98879cec63a            41832 rootless/Packages.xz
- 40db08d179db0856f421205371e4df50dae1770559067a2e486dc344efd8f1aa4ad6d319d439945e9e6be0bf8ccd1ca522942a2dc9163fe45f91d8cc689fc173            41134 rootless/Packages.zst
+ 3dfce04613b737047b3c4b1a86799734a55b0cc6764910ec9a2e78705b8b4662f8912d8a95ee1cf705d441b0f5384647dabc25345c3cc6a66d1d374befaee475           186822 rootless/Packages
+ e82c8eaeec1869db4033ece7d5a05d4e2e76e25d7d2d14cab33fb8a54d6bb1e392776aa2f2365b7f48eb006677d06af9bed80df46777e26d80ec6a150124cdaa            42749 rootless/Packages.bz2
+ 77a8dd4cd44cd4b50f9facee814663fee9ae0bbf10966d83039fe6ebf9374c9f40527388430d12616a0c767f8861f39c55f20951e36b4f74153d31b0a6032bc4            50124 rootless/Packages.gz
+ 45561c4280dee38f9d67989786607dc8459617a967efc225bccf85a33d02f4a3d05179b934a37a9f8d7024ad4221680dcba30ea2463bd6c72f5b74c8df6f24f6            67790 rootless/Packages.lz4
+ 155aaee90d82056622b16887141a0566dfff7830f3f05e00803fdd26ff305e780c6e973d3b96b1c4034ac98c36569b6410644c76af16b4bc5a4130986e4e0fa2            42093 rootless/Packages.lzma
+ 15bc0bf544aaf83e4236fceadfbecf49e1d1a45386e5b3fd30ec84ff7ae0c78c8d74f4a4ea5fd19580d5c00f915e4673ecb22c1adc7d82177bf30b35f59cb14f            42148 rootless/Packages.xz
+ b65101834cab988d6cd1dc59642925a5593324d4e2c9f0b79645069bff4bd996f079412f0a0265a7789bee9432052613cb7350c9ae836be98006e8913af8bb11            41447 rootless/Packages.zst
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1fHu2hn62Wfk4dZCnuK51HhMNowFAmstm3MACgkQnuK51HhM
-NoziTw/7BX825tzA/0Yd7JZCDfiAmKyKcq+9amj/eyplGSv7aJ+sG/DitvugRfuu
-gITIj4z2479TJM+vS9nFdAgJFDikuMxMUuf5cXkI0kwdPNmoQl36JTXnhk2yvqF+
-bsLDvcSx9ozO6DohBMXRu0lTB2FgCMJq6mpQ84AYMi+shF6E068DyqDaP32y28M8
-MwBBT+jc17xE7ycUET/tnnKRPePJi8vFgrZR3No7Q/1Y5hxc+ggAU7bBLBFA5G/l
-4F2rUKySFVNswhjm0lVWNYY9u6/5uCQpGZlOjlMeKn2L3YnE9nS9qrlM4Za6RCrb
-A4fvuAeyd7tvJzeahpotFqCRHmKGj91Zr1FLRxcnm5C7tEqpdYc17s+ux3L0yyKK
-EVIalRVcOeYGdaiJatn7NeazsD0LzpeAfg5aMsmHPCJFrYMU5TPn0ynqDIGiWT/T
-UxmLkt2LADZCvQR0p7LIKJlRuooPfzLi67Cx6TayQlTfFRg/mkIlGqDZljHbr0h6
-liakAnP9LBOHe2fYGdeyJa2SOZi+bQkdV8d8mRuhnIhvdM6IEx0Z2YPi0OapmTQm
-6uCUCE5UCQTzJVlzjV5EVtjqs9zCjJkC4h9FDNjZ1LqFa6ugW7pW1eOP635ppZa7
-PZt5aVRoHSuvTXPOvVTSQRs1HcVFGv/mxKA4eOD2ny4vDRsS2tA=
-=AYDx
+iQIzBAEBCgAdFiEE1fHu2hn62Wfk4dZCnuK51HhMNowFAmst6qQACgkQnuK51HhM
+NoxXJg/9GWyERuGiPul41pbhSyyHrJH3LBgGr6gJN45tkadXWzcYM8cEU3QN8Zji
+U/Tt7iIO+DDUMDYKp4BoqlW6XWC6JBx+LITmFGlKqGxHpSEFzBC3/kEaItZS2GED
+DjCRafwqWqtG7jEZiL4GQD+dRm04bidNkQTwKicLaiULwF1OI6xFnQ91Rvid7HVN
+lWZV3iIvCLhp/WXHHR6ReAvV+ZFj3tIvb3afJBMZ439T85KwB7BgzYuw+r8GtPXh
+nxSRpSk8pKErYLSOwuZwvkBP1pa4WowUJUdD7iyu0/7Ok//98+oVyIeV9shLFPVr
+c8BemXrl6qGD0JDOCW9maOJGZhs3BrhOmjnFv2rkWBElIoW27yVeYA0CQ72GpcZ8
+EaFoznmCb597ni0GK+TtddfQB502MSSqsgV8tTIeKUoF5g9LCDq5VMWCbaIb3A1v
+4AiSzEwsFrjAGbjGuziymW95MHkbV6KT/TcNtZaXypQgyDHp2HRZYKVHJIQwBRBz
+rxP45mLRbP+fb4mTx/l+IaoMOd5UurvbnXuLWIL+hQ5HR2WsVpOuwazMx++aqZXc
+QYljEvTCz3nG1KLX3nv4+TtEk5o/fbF3a0YqbwFZ9jgMWVTmHk7tCA8w97AB+bRJ
+TQby9P7cXXaSeeeK5HzaWP9sZ87ZcTuHKr2nGRiu19FjtOikS9k=
+=UoUA
 -----END PGP SIGNATURE-----

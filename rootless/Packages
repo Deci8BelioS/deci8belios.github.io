@@ -485,6 +485,46 @@ Description: A feature-rich enhancement suite for Instagram on iOS
 Name: RyukGram
 Author: Ryuk
 
+Package: com.faroukbmiled.ryukgram
+Architecture: iphoneos-arm
+Version: 2.2.0
+Section: Tweaks
+Maintainer: Ryuk
+Installed-Size: 11912
+Depends: mobilesubstrate
+Conflicts: com.faroukbmiled.ryukgram.legacy, com.socuul.scinsta
+Replaces: com.faroukbmiled.ryukgram.legacy, com.socuul.scinsta
+Filename: ./pool/iphoneos-arm64/RyukGram_2.2.0_IG460.0.0_rootful.deb
+Size: 20717728
+MD5sum: 0a34807641456b0a2fef380f9fe3e737
+SHA1: aad235640098a7ff0766c5dc62b5cda6216588d9
+SHA256: ed6e8e726aa2581cc5547a66e65b5649c6413c01f3d50d54a6b6ae1a7e02bf50
+SHA512: 833af9bce3cb5ea6fbe0318677247b191d07cf37b08c5773a292ef76a7145dd56c9c7c27f92bc8abee448f58dba7fdda427eca26d5a472a288419efb85820a25
+Homepage: https://github.com/faroukbmiled/RyukGram
+Description: A feature-rich enhancement suite for Instagram on iOS
+Name: RyukGram
+Author: Ryuk
+
+Package: com.faroukbmiled.ryukgram
+Architecture: iphoneos-arm64
+Version: 2.2.0
+Section: Tweaks
+Maintainer: Ryuk
+Installed-Size: 11912
+Depends: mobilesubstrate
+Conflicts: com.faroukbmiled.ryukgram.legacy, com.socuul.scinsta
+Replaces: com.faroukbmiled.ryukgram.legacy, com.socuul.scinsta
+Filename: ./pool/iphoneos-arm64/RyukGram_2.2.0_IG460.0.0_rootless.deb
+Size: 20714820
+MD5sum: a70bc5621d3bb3b04a472dc47c1e89fc
+SHA1: fc9720a2a9deaae1a89461304610b7556cfd9d5a
+SHA256: fabbaf63d394dc577f6a614e91973b34a08a591509cd83abe54d597cd24e27a4
+SHA512: ecb8dd4a35296152088f9086716bfef4cf2aa07470142e3bd4a1c23be2a5540698534ba767a15dfb25e483a047b1bdff1bfeaf020075f5fdc7bffdfed44612ce
+Homepage: https://github.com/faroukbmiled/RyukGram
+Description: A feature-rich enhancement suite for Instagram on iOS
+Name: RyukGram
+Author: Ryuk
+
 Package: ch.xxtou.hudapp.jb
 Architecture: iphoneos-arm64
 Version: 1.12.0
