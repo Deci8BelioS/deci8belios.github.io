@@ -4,7 +4,7 @@ Hash: SHA512
 Architectures: iphoneos-arm iphoneos-arm64
 Codename: ios
 Components: main
-Date: Fri, 01 Jan 2027 04:49:26 +0000
+Date: Fri, 01 Jan 2027 14:17:04 +0000
 Description: Repositorio de DeciBelioS para iOS
 Label: DeciBelioS - Rootful
 Origin: DeciBelioS
@@ -18,7 +18,7 @@ MD5Sum:
  c5a7ef751d4bc4ca80aad3c5d96afbee            39530 Packages.lzma
  ed1d71f75425917bea4ab187a7a769d9            39584 Packages.xz
  51a236a3954543ad493e23498cafc8d3            38913 Packages.zst
- d2ba5299a81feb423e095b1d3b1f0a3c              234 Release
+ be792d0f2ae96abdadc570403b07b330              234 Release
 SHA1:
  be1db935dc1a0daef71d1b78913e9ec673e84b5a           173117 Packages
  f53a1f1d73950b3fb7487178d40dea215f3346e1            40107 Packages.bz2
@@ -27,7 +27,7 @@ SHA1:
  71ad40594b382f09518fcf8e7f4c4ba8ba0bfaef            39530 Packages.lzma
  6214a847d297b9e61a669522a72f399f161df420            39584 Packages.xz
  630fc20ffc16d3ee43f3aca1f81642689082c4c4            38913 Packages.zst
- 8d8b123dd6ba4c8118fd9fa2c580c696ba5ec3b3              234 Release
+ 2fbd37e99ab9df8a4426f13e32dd7eab091cee9b              234 Release
 SHA256:
  0495606212a9513014fa25fd4efc83f85aaf86bc4dc278ebea72b22d2862ce23           173117 Packages
  38bbfb13427bae50b909abc28f9d152b37aeaa80e7216896ececd64789db71d2            40107 Packages.bz2
@@ -36,7 +36,7 @@ SHA256:
  9abcd7ff84d219d50833951b1ca0b6892e901ec82a105a6f3d3f30991c305631            39530 Packages.lzma
  28961c6bd0e12988afd22f379c882503c5596b4d8db1d5de73b3285149a72404            39584 Packages.xz
  12a3bc79cf03b7850543710a91fd58dd38a8ee0ef9bceef2dfffdf6464a37a0b            38913 Packages.zst
- e62bbad9e7692cbff9b941afe462e9ef26a782c77bae305149ed5a15a48701e4              234 Release
+ 981749b8e4842ccbbc431e3d0b57a3740f39688f098827e9e02ed48f8b49189c              234 Release
 SHA512:
  e10da93cb4d2543703ba876599c20d8d9463f48040feee002af61576423f3ddc00fac1c1568333f47565ade3e63af15e9b6cd231dad593017cf00f6fdd950334           173117 Packages
  b3186d29fc65bb2cf12270ee9ade5f0a5ec1b959707c375e805e9c5426669c25d22a92cbf88ce320915430b670e7d4234b72443cc56425328e8e4e75d9610b0c            40107 Packages.bz2
@@ -45,20 +45,20 @@ SHA512:
  10586ea6a0e57c188a6d30f77da865c5714919ad229c7358c6d9ec80db9d7516a8ff25b363cc40b1d9f6daabdb4e66f26a85b866f0970a68072b7d043b11354d            39530 Packages.lzma
  05ca8df62209e05db6199e131ff9bc321720529df8b1e5649e6e2cbcc94c045973ed539c50135f3bfaef20514f358ef7c1757e9ecaba2b1f91acd5db6cf97fb9            39584 Packages.xz
  bb41ae1bf15a83133335b0815da63cc77cf1d15c44278eb7c07c3a8ecdcf5aaae358ec44e4b68e19d9589328b9c00bf57a5748f981db7e279fd2919de38dcd66            38913 Packages.zst
- 7a09bfb578698923fb75a9599c00ae82f952b4d81acbe4617f1c7304cc78deb387a9899e901e77af35db6e21db49239c7719b9f878dd01bb9b590e47b965bf48              234 Release
+ 6cd4e5918f27d73c318bc2ffb12673a7265e190ff2aa3d014e373c1de27b933078de45abf9eae6497160a37fe5cbbc1f7e5d3e3210bf59279baefcdd79025c14              234 Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE1fHu2hn62Wfk4dZCnuK51HhMNowFAms3MFgACgkQnuK51HhM
-NozMNxAAg47O8dMTKXzkmjFn3mUwB37k0Ar/5DBv3envdBpVhhZIVg6uYjnwtduj
-G6c7tEsTOkF8cx2JnaSpSH4P4hXwZ6daFJHpFlgi2Ad+TYAPw35moey86eUG1sre
-mSJCQEx0ZyrcWxniATGF4GobPgdT+HlgCCl2CLBltThuGwl9CfOAabtmvm0UtS7A
-1CSRZAazcq9IJBocnCBa2BZT02qSc6YwhzKqAJBpCMY/Y5pFH9MzrmbyVPU+iC17
-eTx+Z5KGjBE1kbZbmmNuoL7eKRZgmD5d45dP1ybKz18daL+Swk2A8SX/r2Pk3EKF
-BDLf/6hElk1wWdqRns3cbcwptjdHyCazDyNv5a7y4ToppvTLpU6+10RVd9j1wLhA
-A7IcEGFCgPBU5d9eYziNeffMrfVnho1cU3KysrjF/kM778DDzj13mN+gTQLIPo+V
-IN6b78ElT4JKkEkyZlRubCPlkgGLYP+YyDXUJsgMtVsM8foWWEcIiyXSAdJD+9K4
-/DE1WlvVwXgGB5NmIvbi64AVlm0CAcgD2ao4LG1YDHxnyy4UkJQ/9avrNsA1Tmfy
-ECVmgtUrHn/8LAodA2yZMuR+Ov6OfstI8hjG0WjsDptgzmog78fe3oWJblh1Qz3i
-ZnJNeUoReH+mLhjsMoEEx1jvHFqJXxegu7u2NWJ5kBHQuFGyWeQ=
-=OsxU
+iQIzBAEBCgAdFiEE1fHu2hn62Wfk4dZCnuK51HhMNowFAms3tWIACgkQnuK51HhM
+NowQ1A//djRnG+fWF6KiqpX0YxauiOZPIsLsSn6OUTaS1dPbs/4ewK8Lkg6227cq
+T59dQkQ4Uau9OMp79gO2WkvdZRbaKzNH+9VnFT9cZ0aeqGLdm1uq8uLpt40P3p7f
+F0/rHyzvqNbRySm/bwmrivvQ+5x6jtWV6VruUyadASU4UwplgX8vxYdDP4wVQYv4
+Sg7aBdpy2sUqKCPr2N1vSIHdDfTRmIR6x9xQwdLsWtzL0nV5MWvDjP916dTaoIh/
+Ri4C2Ru8/WYCoEP0ghuXvZyLbbwf2OwvQ4ca6MNWz3FuTyZa2iGrvaV+tDZrgu6Y
+KlVLJh+OrOAD5CyI2P3Lcwg9NNR+JuZr5cEroUAa94bwDQa+TdoFiBXh+nNU1Brd
+WPa9k2jMW6QM/CzexsBavUJXkO2lDgfUplodZIg8NsMMU4nWC53yBUm+BTErMf/f
+ykWNKZU+G5s3hPflNfOi3hxKi5gtghAzhTJZGn8oXygyXUkJ8Z4JpyqKAZF8zZgs
+3pz9n9X/vqrranFBib6W9GOANv4amLHoxndEtYEYYBMK+UkjPU9/5Z+AEPIiyTxy
+Duvlt4ud+NvROOEfH75/2ARiEfLF+lzc6kS89FPqI3efGFg8QJWiA5mpqINSkAuV
+7/iBAOSnOmRQjkK4h8fVoV1BEtY9dzZi2IXtGpkk6TicXOdQrh4=
+=iEaz
 -----END PGP SIGNATURE-----
